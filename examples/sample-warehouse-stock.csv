@@ -1,0 +1,18 @@
+SKU,Product,Quantity,Location
+CPD-JKT-BLK-S,Cascade Trail Jacket Black S,12,A1
+CPD-JKT-BLK-M,Cascade Trail Jacket Black M,11,A1
+cpd-jkt-nvy-m,Cascade Trail Jacket Navy M,6,A2
+CPD-JKT-NVY-L,Cascade Trail Jacket Navy L,5,A2
+CPD-BNE-CHR,Summit Merino Beanie Charcoal,20,B1
+CPD-BNE-OAT,Summit Merino Beanie Oatmeal,14,B1
+CPD-BNE-FOR,Summit Merino Beanie Forest,9,B1
+CPD-SCK-M,Ridge Line Hiking Socks M,38,C1
+CPD-SCK-L,Ridge Line Hiking Socks L,15,C1
+CPD-MUG-WHT,Timber Enamel Mug,25,D1
+CPD-PCK-SLT,Alpine Daypack 22L Slate,9,E1
+CPD-PCK-MOS,Alpine Daypack 22L Moss,4,E1
+CPD-BTL-24,Trail Water Bottle 24 oz,30,F1
+CPD-BTL-18,Trail Water Bottle 18 oz,22,F1
+CPD-HAT-001,Trail Cap,17,G1
+CPD-GLV-001,Liner Gloves,-2,G2
+,Unknown item,5,G3
