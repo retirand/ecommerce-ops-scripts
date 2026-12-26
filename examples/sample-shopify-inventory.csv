@@ -1,0 +1,16 @@
+Handle,Title,Option1 Value,Variant SKU,Variant Inventory Qty,Variant Price
+cascade-trail-jacket,Cascade Trail Jacket,S,CPD-JKT-BLK-S,12,129.00
+cascade-trail-jacket,,,CPD-JKT-BLK-M,8,129.00
+cascade-trail-jacket,,,CPD-JKT-NVY-M,6,129.00
+cascade-trail-jacket,,,CPD-JKT-NVY-L,5,129.00
+summit-merino-beanie,Summit Merino Beanie,Charcoal,CPD-BNE-CHR,20,34.50
+summit-merino-beanie,,,CPD-BNE-OAT,14,34.50
+summit-merino-beanie,,,CPD-BNE-FOR,9,34.50
+ridge-line-hiking-socks,Ridge Line Hiking Socks,M,CPD-SCK-M,40,18.00
+ridge-line-hiking-socks,,,CPD-SCK-L,-3,18.00
+timber-enamel-mug,Timber Enamel Mug,Default Title,CPD-MUG-WHT,25,16.00
+alpine-daypack-22l,Alpine Daypack 22L,Slate,CPD-PCK-SLT,7,89.00
+alpine-daypack-22l,,,CPD-PCK-MOS,4,89.00
+alpine-daypack-22l,,,CPD-PCK-SLT,2,89.00
+trail-water-bottle-24oz,Trail Water Bottle 24 oz,Default Title,CPD-BTL-24,n/a,24.00
+camp-lantern,Camp Lantern,Default Title,,3,39.00
