@@ -8,6 +8,10 @@ Three small command-line tools for Shopify store operations:
 | `scripts/shopify_redirect_builder.py` | Turns a list of old and new URLs into a Shopify URL redirects import CSV (`Redirect from,Redirect to`). |
 | `scripts/sku_inventory_reconcile.py` | Compares a Shopify inventory export with a warehouse, 3PL, or supplier stock file and lists SKU and quantity mismatches. |
 
+## Checking a Shopify CSV prepared with AI
+
+If AI helped turn a supplier spreadsheet into a Shopify CSV, check the output for duplicate variants. Our [free Shopify CSV checker](https://saturn-csv.marinecacao512.chatgpt.site/?from=script) runs locally in your browser. Compare prices and SKUs with the supplier file yourself. The checker can flag a formatting problem, but it can’t tell whether a valid-looking price is the right one.
+
 ## Requirements
 
 - Python 3.9 or newer
@@ -80,8 +84,6 @@ JSON report written to audit-report.json
 If required headers are missing or duplicated, `--fix` does not write an output file and the exit code is 1.
 
 The four remaining blockers in the demo file are a duplicate SKU (`CPD-JKT-BLK-S`), a beanie variant with no `Option1 Value`, a `Status` of `live`, and a row with an empty handle. The exact duplicate row is removed, so its duplicate-variant blocker goes away.
-
-If you'd rather not install anything, the free [Shopify CSV Import Error Checker](https://csv-import-checker.apps.grok.bot) checks a product CSV in your browser. Files stay in your browser.
 
 ## 2. Bulk URL redirect builder
 
